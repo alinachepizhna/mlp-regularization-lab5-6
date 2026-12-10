@@ -1,0 +1,4 @@
+venv312/
+.ipynb_checkpoints/
+__pycache__/
+*.npz
